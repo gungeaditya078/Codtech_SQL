@@ -1,0 +1,2 @@
+mysqldump -u root -p company_db > backup.sql
+mysql -u root -p company_db < backup.sql

@@ -1,0 +1,4 @@
+INNER JOIN → Only matched employees
+LEFT JOIN → All employees shown
+RIGHT JOIN → All departments shown
+FULL JOIN → All records from both tables

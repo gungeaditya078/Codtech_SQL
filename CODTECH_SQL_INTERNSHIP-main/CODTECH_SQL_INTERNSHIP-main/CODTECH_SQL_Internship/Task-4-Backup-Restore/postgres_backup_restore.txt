@@ -1,0 +1,2 @@
+pg_dump -U postgres company_db > backup.sql
+psql -U postgres -d company_db < backup.sql
